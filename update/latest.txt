@@ -1,7 +1,7 @@
-version 0.79
+version 0.80
 base 0.73
-file 324496 a5167784a792648008386fe2aa6a80c9de5c3591368e875c9f1a7fed4f064067 update/Patch-0.79.0.pck | packs/Patch-0.79.0.pck
-file 3820032 3dbce23b4fbb23a6ccf350622c7ef35cbf5a154f6a86c76baf2b6b66a7f0ae8a update/shear.dll | shear.dll
+file 345320 6686747e528b8e7dfeb4ebf76973def1dbf86096bcff56c2715170129b57cb00 update/Patch-0.80.0.pck | packs/Patch-0.80.0.pck
+file 3830784 13487fc6fb6af82c8562cdb3f6398771b7c08542636a25978c3e231cee447630 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Flying together: your friend sees the same aircraft as you, with the same damage and at the same gate. The bridge reaches the door, and the grey walls at airports are gone. Both need 0.80.
 news Keuda-talo in Kerava, Finland, in its real shape, and a new flight in the snow: Over Kerava.
 news In a shared cockpit the head of your friend turns to where your friend looks.
 news Two pilots in one aircraft now see each other in the cockpit, with the name above the head.
