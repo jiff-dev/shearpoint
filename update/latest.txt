@@ -1,7 +1,7 @@
-version 0.75
+version 0.76
 base 0.73
-file 222092 ff3cee4e720704b3b0b4ed5cbc17c98f3068801fc40381919b205ad5c7f66b8f update/Patch-0.75.0.pck | packs/Patch-0.75.0.pck
-file 3759616 20662cbf74e046b46af08a33fdfb6e6bf919918801cee0149a2a82033372b612 update/shear.dll | shear.dll
+file 264840 32aa8a6f7ede32422da899658566160f13e2f618645daf7f6be3624c6ed8fe09 update/Patch-0.76.0.pck | packs/Patch-0.76.0.pck
+file 3767296 46381811bd731d3270e3e295aa0f463c30d08d16ccb665331bb49c2e77ed8366 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Two pilots, one aircraft: in a room press Esc, Fly with friends, Sit beside your friend. Your friend presses F8, and you both fly the same plane.
 news Real airlines: Qatar Airways, Emirates, Lufthansa, Aegean, Ryanair and 27 more. Pick yours under Airline in the menu.
 news The aircraft no longer turns off the runway by itself: it keeps straight until you touch Q or E.
 news If the game ever stops by itself, the menu now tells you why, and lowers the graphics when the graphics card was the reason.
