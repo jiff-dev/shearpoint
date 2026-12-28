@@ -1,8 +1,9 @@
-version 0.74
+version 0.75
 base 0.73
-file 217348 ff78ca90f67718fdbf5fd9f8817e18be69170327e93c5f1adfe189ca2f782741 update/Patch-0.74.0.pck | packs/Patch-0.74.0.pck
+file 222092 ff3cee4e720704b3b0b4ed5cbc17c98f3068801fc40381919b205ad5c7f66b8f update/Patch-0.75.0.pck | packs/Patch-0.75.0.pck
 file 3759616 20662cbf74e046b46af08a33fdfb6e6bf919918801cee0149a2a82033372b612 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
+file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -11,8 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
-news Your career: time in the air makes your rank, from Student Pilot to Chief Pilot. Seven ranks, and each one opens bigger aircraft.
-news You see your rank, your hours and your logbook in the menu. Missions lend you their aircraft at any rank.
-news Prefer everything open? Settings, Game, switch off "Ranks unlock aircraft".
+news Real airlines: Qatar Airways, Emirates, Lufthansa, Aegean, Ryanair and 27 more. Pick yours under Airline in the menu.
+news The aircraft no longer turns off the runway by itself: it keeps straight until you touch Q or E.
+news If the game ever stops by itself, the menu now tells you why, and lowers the graphics when the graphics card was the reason.
+news Your career: time in the air makes your rank, and each rank opens bigger aircraft. Switch it off in Settings, Game.
 news Fly with friends: one makes a room, the others type its code. Up to 16 of you in the same sky.
-news Runs on older processors too.
