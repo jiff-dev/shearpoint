@@ -35,7 +35,7 @@ Modelled by code for this project (`tools/props`). They are not copies of real m
 Godot Engine, MIT licence. Ground, bark and leaf textures from the earlier versions are listed in the README.
 
 ## Airline paint
-- **All airlines are invented** and drawn by code for this project (`tools/airlines.py`): names, emblems, colours and call signs belong to no real airline. A likeness would be chance.
+- **Airlines**: the names, colours and marks of real airlines belong to those airlines. They are shown the way aircraft look in the real world; no airline has anything to do with this game or supports it. The tails and letterings are simple drawings made by code for this project and only resemble the real ones, the names are set in free fonts. If an airline objects, its paint is taken out: delete `packs/Airlines.pck` and the invented airlines come back.
 - **Boeing, Airbus** and the names of their aircraft are trademarks of their owners, who have nothing to do with this game.
 - Lettering: Inter, Archivo, Montserrat, Cinzel, Playfair Display, Nunito and Poppins (SIL Open Font License), GNU FreeSerif and DejaVu Sans. Only pictures of the words are in the game, not the fonts.
 

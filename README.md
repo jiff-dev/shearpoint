@@ -21,7 +21,7 @@ In the launcher, open **Friends**. One of you clicks **Make a room** and sends t
 Windows 10 or 11 (64-bit), a processor with SSE4.2 (nearly every one since 2011), a Vulkan graphics card (ideally 4 GB or more), about 2 GB of free disk while installing, and an internet connection for sharp ground.
 
 ## Licences
-All airlines in the game are invented. Boeing, Airbus and the names of their aircraft are trademarks of their owners, who have nothing to do with this game. Sources of the map data and all credits: [CREDITS.md](CREDITS.md).
+The game shows aircraft in the colours of real airlines. Their names and marks belong to them, and no airline has anything to do with this game or supports it. Boeing, Airbus and the names of their aircraft are trademarks of their owners, who have nothing to do with this game. Sources of the map data and all credits: [CREDITS.md](CREDITS.md).
 The light aircraft is adapted from the FlightGear C172P and is under the GNU GPL 2. Its source, the converter and the converted files are in [aircraft-source](aircraft-source).
 
 This is a beta, for play and not for navigation.
