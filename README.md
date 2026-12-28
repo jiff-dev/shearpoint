@@ -4,13 +4,13 @@
 
 ![A Shearpoint airliner above the clouds](docs/hero.webp)
 
-## [Download the launcher](https://github.com/jiff-dev/shearpoint/releases/latest/download/Shearpoint-Launcher.exe)
+## [Download the launcher](https://github.com/jiff-dev/shearpoint/raw/game/Shearpoint-Launcher.exe)
 
 1. Put it into an empty folder and start it. If Windows shows a blue warning (the program is not signed): **More info**, **Run anyway**.
 2. Click **Install**. It fetches the game (about 500 MB), and later only what has changed.
 3. Click **Play**.
 
-Without the launcher: take `Shearpoint-0.73-Windows.zip` from the [latest release](https://github.com/jiff-dev/shearpoint/releases/latest), unzip it and open `Shearpoint.exe`.
+Or take [everything as one zip](https://github.com/jiff-dev/shearpoint/archive/refs/heads/game.zip), unzip it and double-click **START_HERE.bat**.
 
 ## Fly with friends
 In the launcher, open **Friends**. One of you clicks **Make a room** and sends the link, the others click it or type the code. Up to 16 aircraft in one sky, with the same weather and hour. [Website and live map](https://shearpoint-production.up.railway.app)
