@@ -1,0 +1,16 @@
+version 0.73
+base 0.73
+file 3708416 741a26edd272fdba0b9a49f22915a8956c5c2e5761e1e604c52d2bd84a4d4434 update/shear.dll | shear.dll
+file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
+server wss://shearpoint-production.up.railway.app
+full 0.73 483708757 e85082e957471c9bfbeff5df7db44b0f73225ee6d0173787200bd665c89c8002
+part 94371840 Shearpoint.zip.001
+part 94371840 Shearpoint.zip.002
+part 94371840 Shearpoint.zip.003
+part 94371840 Shearpoint.zip.004
+part 94371840 Shearpoint.zip.005
+part 11849557 Shearpoint.zip.006
+news Fly with friends: one makes a room, the others type its code. Up to 16 of you in the same sky, weather and hour.
+news You see their aircraft, paint, wheels and lights, with the name above. Everybody is on the map. F7 writes to all.
+news This launcher has a Friends page, and a link from the web page brings you straight into the room.
+news Repaired: a rare crash while an airport was loading. In an emergency the tower keeps giving headings, and a landing beside the river ends that mission.
