@@ -1,7 +1,7 @@
-version 0.83
+version 0.84
 base 0.73
-file 426792 f58681f38fade791256c3742e890d6e1c8df223034c9bb6d4da112ce503f6dd7 update/Patch-0.83.0.pck | packs/Patch-0.83.0.pck
-file 3889664 307aa508a6ea9fb1bc587d3c8fd4f27ed85c1e0822a016197f90403576d5e4d1 update/shear.dll | shear.dll
+file 530980 50d1c44588d8b804baface51a9e57bcb13907719c4a4461a2bc44207e575647f update/Patch-0.84.0.pck | packs/Patch-0.84.0.pck
+file 3894784 496cde16ac849718e142ac4de49c92bb6ee69443a33c2320c11c6127394f39e0 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Crashed planes break into real pieces, no more long black strips
+news Cockpit: framed windows, cupboards and circuit breakers, calmer light at night
+news Hills have rocks, ledges and bushes
 news Trucks and baggage trains no longer drive through the plane or each other when they come and go.
 news Bug check of the whole game: a drawing fault after losing one wing tip is fixed.
 news The fuel truck no longer pokes through the wing, and the catering truck stands at the door instead of in the tail.
