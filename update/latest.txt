@@ -1,7 +1,7 @@
-version 0.81
+version 0.82
 base 0.73
-file 392692 2f3794ae4e2bf4e72c6872cf6b1af41d2d29f99027763a28c10f1c9f58cafdfc update/Patch-0.81.0.pck | packs/Patch-0.81.0.pck
-file 3845632 b516351b8c50d0c7a9daea92dabea21d948aab907a4fefd8deb9891c2dc725e0 update/shear.dll | shear.dll
+file 394788 19c4c60934178c154ab9e44502f035112839acde59b80dc979c701eabfdab421 update/Patch-0.82.0.pck | packs/Patch-0.82.0.pck
+file 3871744 b14422fa554978e4585aee63d12d9aa055cd90593e4dbb728d78a70b543d60c8 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news The fuel truck no longer pokes through the wing, and the catering truck stands at the door instead of in the tail.
+news Trucks and baggage trains keep clear of the aircraft on all 58 Boeing and Airbus types.
 news Turbulence in clouds and bad weather, the worst of it inside thunderstorms.
 news During boarding you now see the open door and the passengers coming in. The wall in front of it is gone.
 news Baggage trains no longer drive through your plane, and no stray lines cross the stand.
