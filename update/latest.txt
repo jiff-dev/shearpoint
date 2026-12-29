@@ -1,7 +1,7 @@
-version 0.82
+version 0.83
 base 0.73
-file 394788 19c4c60934178c154ab9e44502f035112839acde59b80dc979c701eabfdab421 update/Patch-0.82.0.pck | packs/Patch-0.82.0.pck
-file 3871744 b14422fa554978e4585aee63d12d9aa055cd90593e4dbb728d78a70b543d60c8 update/shear.dll | shear.dll
+file 426792 f58681f38fade791256c3742e890d6e1c8df223034c9bb6d4da112ce503f6dd7 update/Patch-0.83.0.pck | packs/Patch-0.83.0.pck
+file 3889664 307aa508a6ea9fb1bc587d3c8fd4f27ed85c1e0822a016197f90403576d5e4d1 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Trucks and baggage trains no longer drive through the plane or each other when they come and go.
+news Bug check of the whole game: a drawing fault after losing one wing tip is fixed.
 news The fuel truck no longer pokes through the wing, and the catering truck stands at the door instead of in the tail.
 news Trucks and baggage trains keep clear of the aircraft on all 58 Boeing and Airbus types.
 news Turbulence in clouds and bad weather, the worst of it inside thunderstorms.
