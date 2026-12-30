@@ -1,6 +1,6 @@
-version 0.91
+version 0.92
 base 0.73
-file 55340708 8aac67b48bec26b928583710e2db189bb9ed27e935f7bc438ee6f9e6dee94af8 update/Patch-0.91.0.pck | packs/Patch-0.91.0.pck
+file 55397460 cb1c1493788d369fec170ee5c43e3b4b48752227edc857e1966e3ec2efa25a8e update/Patch-0.92.0.pck | packs/Patch-0.92.0.pck
 file 3957248 a096ed4f695c8a5037a7a928fe09cb08d8e02e7cf92ba25f372727bb87b7732f update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news "Stall! Stall! Stall!" comes at once and before every other warning
+news New cockpit warnings: speed, overspeed, do not sink, terrain ahead, no flaps at take-off, autopilot off
 news The cabin crew gives the safety talk at the start: belts, oxygen masks, life vests, exits
 news "Too low! Too low! Too low!" when you fly an airliner low and no runway is near
 news Fixed: the co-pilot no longer repeats "nice landing" without end after a landing or after R
