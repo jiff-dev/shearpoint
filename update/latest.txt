@@ -1,6 +1,6 @@
-version 0.90
+version 0.91
 base 0.73
-file 54802904 1ab80f2ee82a7c7d16753a6bb29f9fc876f8f6b6d5a2f4fc951b9eebb25b2052 update/Patch-0.90.0.pck | packs/Patch-0.90.0.pck
+file 55340708 8aac67b48bec26b928583710e2db189bb9ed27e935f7bc438ee6f9e6dee94af8 update/Patch-0.91.0.pck | packs/Patch-0.91.0.pck
 file 3957248 a096ed4f695c8a5037a7a928fe09cb08d8e02e7cf92ba25f372727bb87b7732f update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news The cabin crew gives the safety talk at the start: belts, oxygen masks, life vests, exits
+news "Too low! Too low! Too low!" when you fly an airliner low and no runway is near
 news Fixed: the co-pilot no longer repeats "nice landing" without end after a landing or after R
 news Fixed: the loud noise after a crash that never stopped. The engines now run down and the wreck goes quiet
 news Ground near you is real grass, dry grass and soil with edges, not a stretched satellite photo
