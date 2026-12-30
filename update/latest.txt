@@ -1,6 +1,6 @@
-version 0.95
+version 0.96
 base 0.73
-file 55873264 3fa6b1902de4ccc69dd5d32a537d464dee747beae8faffd08b1c8bfe93625dac update/Patch-0.95.0.pck | packs/Patch-0.95.0.pck
+file 55874608 25a0cfce22551b5bc49cb315a80ac287dbc6707ee7068dff2d22f937c684fb04 update/Patch-0.96.0.pck | packs/Patch-0.96.0.pck
 file 3977728 a5b6203e23f54157d5b38a20160961fe36f4c25f387e4e95add17a6986dd9426 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Helsinki: no more Mykonos terminal floating in the sky
 news Engines have real 3D fan blades that spin, made in Blender
 news New wheels with grooved tyres, bolts and brakes on every airliner
 news Rounder noses, framed cockpit windows and light grey wings
