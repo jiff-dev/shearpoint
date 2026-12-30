@@ -1,7 +1,7 @@
-version 0.94
+version 0.95
 base 0.73
-file 55430580 44f34c90869bf66d64f12be05263db68d77387e17ecf2c19d142eb85b9df7b99 update/Patch-0.94.0.pck | packs/Patch-0.94.0.pck
-file 3973120 a58595d06ae237c6ec374f6cd1672ccebf7aa9652fd4e5c9c71471ea2e9c864c update/shear.dll | shear.dll
+file 55873264 3fa6b1902de4ccc69dd5d32a537d464dee747beae8faffd08b1c8bfe93625dac update/Patch-0.95.0.pck | packs/Patch-0.95.0.pck
+file 3977728 a5b6203e23f54157d5b38a20160961fe36f4c25f387e4e95add17a6986dd9426 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Engines have real 3D fan blades that spin, made in Blender
+news New wheels with grooved tyres, bolts and brakes on every airliner
+news Rounder noses, framed cockpit windows and light grey wings
 news The wheels stay on their legs while the gear goes up and down
 news The boarding bridge meets the door of the plane, also where the ground slopes
 news The terminal of Mykonos no longer follows you to other airports
