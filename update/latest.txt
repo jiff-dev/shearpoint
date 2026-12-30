@@ -1,7 +1,7 @@
-version 0.86
+version 0.87
 base 0.73
-file 54734252 ff1cf5904e2a36087c0d60fe4c2c4358bf8e74bb593b037364fe3b3bcdc5fd70 update/Patch-0.86.0.pck | packs/Patch-0.86.0.pck
-file 3916288 5e8b026002367fd400cf1c35168a6d83f607cb8e94ec51a92c039de469e49ecc update/shear.dll | shear.dll
+file 54778492 2cdc961a8cebbfa559fa925a139740e19d3577c41e2750988c72c518d28582e7 update/Patch-0.87.0.pck | packs/Patch-0.87.0.pck
+file 3954176 d598b3f237d84673103cb5c1d3182e67078947d5c4b45a0dcd5cd515740990e7 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Mykonos: clay pots, pink bougainvillea, awnings, stone terraces, softer evening shade
+news Car parks with lanes, kerbs and lamp posts
+news No more railway tracks across airports where the real line runs in a tunnel
 news Car parks: every car stands inside its own painted bay
 news Roads have smooth curves instead of hard corners and steps
 news Trees show real leaves, not flat dark shapes
