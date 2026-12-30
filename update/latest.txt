@@ -1,7 +1,7 @@
-version 0.92
+version 0.93
 base 0.73
-file 55397460 cb1c1493788d369fec170ee5c43e3b4b48752227edc857e1966e3ec2efa25a8e update/Patch-0.92.0.pck | packs/Patch-0.92.0.pck
-file 3957248 a096ed4f695c8a5037a7a928fe09cb08d8e02e7cf92ba25f372727bb87b7732f update/shear.dll | shear.dll
+file 55402276 2cf1663447b70e80856d732de6b0ee16886045ea9f96cf54c255dc6dd23a5d87 update/Patch-0.93.0.pck | packs/Patch-0.93.0.pck
+file 3971584 aaa1007cedd9dbf8c7fe7375978816f5bcccb80e6b2bc17f75debf689030d55a update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news No more backflips: trucks turn round like real trucks
+news Trucks, bus and tug wait at the edge of the apron instead of vanishing
+news The tug is hooked to the nose wheel and no longer pushes you into the grass
+news Istanbul: the old hills between the runways are gone
 news "Stall! Stall! Stall!" comes at once and before every other warning
 news New cockpit warnings: speed, overspeed, do not sink, terrain ahead, no flaps at take-off, autopilot off
 news The cabin crew gives the safety talk at the start: belts, oxygen masks, life vests, exits
