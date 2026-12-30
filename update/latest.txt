@@ -1,7 +1,7 @@
-version 0.87
+version 0.88
 base 0.73
-file 54778492 2cdc961a8cebbfa559fa925a139740e19d3577c41e2750988c72c518d28582e7 update/Patch-0.87.0.pck | packs/Patch-0.87.0.pck
-file 3954176 d598b3f237d84673103cb5c1d3182e67078947d5c4b45a0dcd5cd515740990e7 update/shear.dll | shear.dll
+file 54785472 bc444721473a8202de1738c7bf374ed315ddba9fdb28b1a7009b5e92c68aa4c6 update/Patch-0.88.0.pck | packs/Patch-0.88.0.pck
+file 3957760 c3a7fc376f658bef8796bb8216a9234f389d64db579eb56a60d546d97fb1375e update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Ground near you is real grass, dry grass and soil with edges, not a stretched satellite photo
+news Green countries: no more brown smears between roads and buildings
+news More grass and bushes, lighter trees
 news Mykonos: clay pots, pink bougainvillea, awnings, stone terraces, softer evening shade
 news Car parks with lanes, kerbs and lamp posts
 news No more railway tracks across airports where the real line runs in a tunnel
