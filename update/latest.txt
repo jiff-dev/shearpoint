@@ -1,6 +1,6 @@
-version 0.84
+version 0.85
 base 0.73
-file 530980 50d1c44588d8b804baface51a9e57bcb13907719c4a4461a2bc44207e575647f update/Patch-0.84.0.pck | packs/Patch-0.84.0.pck
+file 54690464 ae2d848bdf68ca38c3be2605597288575a4af69a19b5f1f4b2f2c162f4218e87 update/Patch-0.85.0.pck | packs/Patch-0.85.0.pck
 file 3894784 496cde16ac849718e142ac4de49c92bb6ee69443a33c2320c11c6127394f39e0 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Real trees, bushes and rocks: 3D scans of real ones instead of drawn ones
+news Seats, carpet and plastic in the cockpit and cabin come from scans of real materials
 news Crashed planes break into real pieces, no more long black strips
 news Cockpit: framed windows, cupboards and circuit breakers, calmer light at night
 news Hills have rocks, ledges and bushes
