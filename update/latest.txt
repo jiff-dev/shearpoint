@@ -1,6 +1,6 @@
-version 0.998
+version 0.999
 base 0.73
-file 35579748 3ada09b8b43b532ae8dbe101aa4fdee6b2fa1cbda5468c60051162842e8b711d update/Patch-0.998.0.pck | packs/Patch-0.998.0.pck
+file 35584244 eeb1484af0e7731645b0048c4c1baa74d280d3a0322d89e74017deb96f181aa5 update/Patch-0.999.0.pck | packs/Patch-0.999.0.pck
 file 4078080 951d47860760cd8ea98ee2dc71e93d3aa59dc3afc8e0da61541ab21b1f85cbdc update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -13,6 +13,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Dusk like in a photo: ground and aircraft glow in the evening light
+news Terminal glass mirrors the clouds, wet aprons mirror the lights
+news Flight deck: worn carpet, real screen glass, creased uniform
 news The aircraft mirrors the airport around it (Ultra and Cinematic)
 news Real roofs and house colours, smoother runways
 news More natural grass, trees and sky
