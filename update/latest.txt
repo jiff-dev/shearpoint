@@ -1,6 +1,6 @@
-version 0.993
+version 0.994
 base 0.73
-file 65503668 fcf7bab7aade749bfe910e374d9229649bf0048d7ff21db9027f72c386ff1450 update/Patch-0.993.0.pck | packs/Patch-0.993.0.pck
+file 84148316 66419c62ce02b769c00f2275ea36be4f46488c925a0a7890d2e27404f82ea05c update/Patch-0.994.0.pck | packs/Patch-0.994.0.pck
 file 4037120 1b89b3a0ea1ec74bf68ca3242788cf15b0b27613b1675fe62fc00c3aeb90fedf update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Cabin: bins with doors and latches, reading lights, galleys with trolleys, ovens and coffee
+news Cockpit: pilot seats with armrests and belts, real knobs and switches in every plane
+news Airports: new vans, trucks, pushback tugs and baggage tractors
 news Sky: clouds with real shapes and shade, small high clouds, more glow after sunset
 news Big jets: landing gear with doors, struts and tilting wheels
 news Airports: other pilots can call Mayday, fire trucks drive to them
