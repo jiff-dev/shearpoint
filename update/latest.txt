@@ -1,7 +1,7 @@
-version 0.99.5
+version 0.99.6
 base 0.73
-file 60074824 59ff3c12a3e943b73eca19a7c4436d18cee8a66537107701bf200f84d279e266 update/Patch-0.99.5.pck | packs/Patch-0.99.5.pck
-file 3986432 eae0bb14861964e87188ca7336b9847e2bf8441492a9e0e81dd029132930210c update/shear.dll | shear.dll
+file 61449472 1175a85f3ac66f75d8d154e0b07c142344acbd195c34349399ddf3f3c179391b update/Patch-0.99.6.pck | packs/Patch-0.99.6.pck
+file 3985920 35e79c840524361ee611c23ba810a7dfe13764a5b12a52a36bed8f1f161e488d update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Mykonos: new terminal like the real one, windmill and chapel, made in Blender
+news Helsinki: cars on raised roads no longer leave only shadows, no pillars through the road
 news Cockpit: the side panel no longer pokes through the wall
 news Cockpit: new yoke, sidestick, thrust levers and pedals made in Blender
 news Big planes: new main landing gear made in Blender
