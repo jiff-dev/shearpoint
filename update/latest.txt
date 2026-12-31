@@ -1,7 +1,7 @@
-version 0.999.3
+version 0.999.4
 base 0.73
-file 35606520 63391ea43e4c326e20a4af181a56cf42b4b57ceafdcf8398bc35d0899612db7d update/Patch-0.999.3.pck | packs/Patch-0.999.3.pck
-file 4105216 c848ed4740abbc634b79de5af231f3ecf61451b69d65d9b51899c3a66a0e7b2c update/shear.dll | shear.dll
+file 53169868 e81d1cd1a09725660d481723a44cdcba61c77e92c0970caef3dd72957523f898 update/Patch-0.999.4.pck | packs/Patch-0.999.4.pck
+file 4122112 562199638579b071297b0eb42de7b7a7b34b17bb1f54a928f12c6ed21b42ecd2 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Dubai, London Heathrow and New York JFK: real terminals made in Blender
+news Trees of many more shapes, in 3D farther out
 news Houses and terminals in real 3D: windows, doors, bars, entrances
 news Runways of thick asphalt with real stones and edges
 news No more floating pieces of buildings, no grass on paving
