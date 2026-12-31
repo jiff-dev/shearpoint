@@ -1,6 +1,6 @@
-version 0.99.1
+version 0.99.2
 base 0.73
-file 57502804 13422322af4e2ba0bfd04cbe7a2af87daec95dc09d4ece55c16514d1d9f69b3a update/Patch-0.99.1.pck | packs/Patch-0.99.1.pck
+file 57506068 9d851cc5af6b3bdec0dc2d6f5089f50090de7ab2eaa40d8fa73e8fe4243002c2 update/Patch-0.99.2.pck | packs/Patch-0.99.2.pck
 file 3986432 eae0bb14861964e87188ca7336b9847e2bf8441492a9e0e81dd029132930210c update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Free camera: press F4 and fly around with the mouse and WASD
 news Helsinki: no more little houses on the apron, and a real control tower
 news Helsinki: the old brick block is a real glass terminal now, made in Blender
 news No more boarding bridges stuck to office towers, no more pillars through roads
