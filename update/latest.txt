@@ -1,7 +1,7 @@
-version 0.98
+version 0.99
 base 0.73
-file 57329728 a6ac8b349e8afe4244817f82655293161aa29f11bc5b657dcb5cbf508bb74c18 update/Patch-0.98.0.pck | packs/Patch-0.98.0.pck
-file 3978752 fe70b143eac806bc3c0045659210b8e271eb06cc0c59ccfe26809c9d3d474ca3 update/shear.dll | shear.dll
+file 57502324 6136d45dfae4825a37ef95f583d879e4bac69a199f4e14fa2ae4b858ea98bc26 update/Patch-0.99.0.pck | packs/Patch-0.99.0.pck
+file 3980288 d62efe92e90e23e9aaf521f75218de45b7cc24179d928b325ade18d4cb7f4c7e update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Helsinki: the old brick block is a real glass terminal now, made in Blender
+news No more boarding bridges stuck to office towers, no more pillars through roads
 news Engines: real exhaust cones, vanes, latches, grilles and rivets, made in Blender
 news New landing gear legs with hoses, brakes and bolts, and a tail exhaust
 news Helsinki has a real terminal: glass walls, skylights, its name on the roof, made in Blender
