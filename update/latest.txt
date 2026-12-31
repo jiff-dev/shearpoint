@@ -1,6 +1,6 @@
-version 0.97
+version 0.98
 base 0.73
-file 56683728 b44b9856f84c5b3d5cc9c2fd7e88d905cecd0ea24b84919b3d38ec5a687ee367 update/Patch-0.97.0.pck | packs/Patch-0.97.0.pck
+file 57329728 a6ac8b349e8afe4244817f82655293161aa29f11bc5b657dcb5cbf508bb74c18 update/Patch-0.98.0.pck | packs/Patch-0.98.0.pck
 file 3978752 fe70b143eac806bc3c0045659210b8e271eb06cc0c59ccfe26809c9d3d474ca3 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Engines: real exhaust cones, vanes, latches, grilles and rivets, made in Blender
+news New landing gear legs with hoses, brakes and bolts, and a tail exhaust
 news Helsinki has a real terminal: glass walls, skylights, its name on the roof, made in Blender
 news More airports get terminals with windows and boarding bridges instead of grey boxes
 news Helsinki: no more Mykonos terminal floating in the sky
