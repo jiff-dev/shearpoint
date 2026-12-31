@@ -1,6 +1,6 @@
-version 0.99.8
+version 0.99.9
 base 0.73
-file 63197544 40217a4f1314c68f5b26d0e8ad7ec9156d788c9e7718caf21b20eaa090d504fb update/Patch-0.99.8.pck | packs/Patch-0.99.8.pck
+file 63198888 3a64282f539ea2b946960032a17e73c37ef66f3049d7253a84cbfc554ea64a59 update/Patch-0.99.9.pck | packs/Patch-0.99.9.pck
 file 4031488 bcbf6d4a0b699ee2078ea805b03309176b28f97f1e4b7a2d4f16087e9c09ddc9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Light: no more black shadows by day, livelier colours
 news Mykonos: no more columns and floating lights on the terminal
 news Airports: roads no longer run into buildings or end in nothing
 news Cabin: all new passenger seats made in Blender, bigger screens, blue mood light, in every airliner
