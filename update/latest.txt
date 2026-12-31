@@ -1,7 +1,7 @@
-version 0.996
+version 0.997
 base 0.73
-file 35546116 f04316b2db836f9c5a6207ddf5dbe148dcbe126612d6584738d1d9d30f41f2e8 update/Patch-0.996.0.pck | packs/Patch-0.996.0.pck
-file 4062208 f35108ff68abba33ed48ef5140ed544d10f0ceafd4aea01b4e76a39b718db745 update/shear.dll | shear.dll
+file 35555952 c111ad8f15c4e80b8d1251f3d9e2b89b835d7e54028e7ce2acdcb9c84ced0dca update/Patch-0.997.0.pck | packs/Patch-0.997.0.pck
+file 4078080 951d47860760cd8ea98ee2dc71e93d3aa59dc3afc8e0da61541ab21b1f85cbdc update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Real street lamps in every town
 news Hangars and warehouses with real doors and walls
 news New airport fire engine and toilet truck
 news Real runway, approach and landing lamps
