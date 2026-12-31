@@ -1,7 +1,7 @@
-version 0.999
+version 0.999.1
 base 0.73
-file 35584244 eeb1484af0e7731645b0048c4c1baa74d280d3a0322d89e74017deb96f181aa5 update/Patch-0.999.0.pck | packs/Patch-0.999.0.pck
-file 4078080 951d47860760cd8ea98ee2dc71e93d3aa59dc3afc8e0da61541ab21b1f85cbdc update/shear.dll | shear.dll
+file 35589192 b87f6c4b452d1606f35391571d62124aa2dc12dd0c61aca8438ad41ae0e31b8e update/Patch-0.999.1.pck | packs/Patch-0.999.1.pck
+file 4083200 fc64afc1c7adbba56b341cb0671a689a108d4f4f54374fa4d762fc65e07ccb27 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Istanbul fixed: terminals stand on the ground, nothing floats
+news Trees of every size, natural forest edges
 news Dusk like in a photo: ground and aircraft glow in the evening light
 news Terminal glass mirrors the clouds, wet aprons mirror the lights
 news Flight deck: worn carpet, real screen glass, creased uniform
