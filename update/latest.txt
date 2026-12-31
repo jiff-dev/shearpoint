@@ -1,7 +1,7 @@
-version 0.99.6
+version 0.99.7
 base 0.73
-file 61449472 1175a85f3ac66f75d8d154e0b07c142344acbd195c34349399ddf3f3c179391b update/Patch-0.99.6.pck | packs/Patch-0.99.6.pck
-file 3985920 35e79c840524361ee611c23ba810a7dfe13764a5b12a52a36bed8f1f161e488d update/shear.dll | shear.dll
+file 63196888 190ddd2c66eb2881a7240ba1f6f1f1e17391fe2f7c17b4832aac1b73123692e9 update/Patch-0.99.7.pck | packs/Patch-0.99.7.pck
+file 4006400 5fe01fe065ad41ab99fc3c925d88e5d97f7c13b3c23ffc94731cc2c884101e43 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Cabin: all new passenger seats made in Blender, bigger screens, blue mood light, in every airliner
+news Helsinki: the missing east terminal, solid bridges, cleaner taxiways and aprons
 news Mykonos: new terminal like the real one, windmill and chapel, made in Blender
 news Helsinki: cars on raised roads no longer leave only shadows, no pillars through the road
 news Cockpit: the side panel no longer pokes through the wall
