@@ -1,6 +1,6 @@
-version 0.99.2
+version 0.99.3
 base 0.73
-file 57506068 9d851cc5af6b3bdec0dc2d6f5089f50090de7ab2eaa40d8fa73e8fe4243002c2 update/Patch-0.99.2.pck | packs/Patch-0.99.2.pck
+file 58308420 f257599b3d71400b6a9c9fb02b9233d31afac04e6861a5b79e86a7fa7f3a4b52 update/Patch-0.99.3.pck | packs/Patch-0.99.3.pck
 file 3986432 eae0bb14861964e87188ca7336b9847e2bf8441492a9e0e81dd029132930210c update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -12,6 +12,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Big planes: new main landing gear made in Blender
 news Free camera: press F4 and fly around with the mouse and WASD
 news Helsinki: no more little houses on the apron, and a real control tower
 news Helsinki: the old brick block is a real glass terminal now, made in Blender
