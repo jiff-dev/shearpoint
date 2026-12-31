@@ -1,7 +1,7 @@
-version 0.991
+version 0.992
 base 0.73
-file 63207080 e143f1b6a7bcafb87a6427ba0874f925ded8a3a44b0c84e49357e647efb3b1c3 update/Patch-0.991.0.pck | packs/Patch-0.991.0.pck
-file 4031488 bcbf6d4a0b699ee2078ea805b03309176b28f97f1e4b7a2d4f16087e9c09ddc9 update/shear.dll | shear.dll
+file 63224444 79e13358b5ccb6af4b57fceb74ada5e6fcb8663d0525908e46db1bda34e693cf update/Patch-0.992.0.pck | packs/Patch-0.992.0.pck
+file 4031488 226df2d80905cb89c2ec959c84cf06d3fbf5057b4ec8098a3406c34e2d322500 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 server wss://shearpoint-production.up.railway.app
@@ -12,6 +12,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Crashes: burning fuel, big fireball, tall black smoke, torn metal on the ground
+news Kestrel: smoke and fire can be seen on the small plane too
 news Grass: thick real 3D grass, three times as far as before
 news Light: no more black shadows by day, livelier colours
 news Mykonos: no more columns and floating lights on the terminal
