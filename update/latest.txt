@@ -1,9 +1,10 @@
-version 0.994
+version 0.995
 base 0.73
-file 84148316 66419c62ce02b769c00f2275ea36be4f46488c925a0a7890d2e27404f82ea05c update/Patch-0.994.0.pck | packs/Patch-0.994.0.pck
-file 4037120 1b89b3a0ea1ec74bf68ca3242788cf15b0b27613b1675fe62fc00c3aeb90fedf update/shear.dll | shear.dll
+file 35026772 0544b3b279db745b2879be2058b54371e4a91fc87688eec31d8b043e6ef597fa update/Patch-0.995.0.pck | packs/Patch-0.995.0.pck
+file 4047360 0295e0e5eff85fe53a4c78755ebb4dc1ad8edde97ae9683ef41135e8f9613f2e update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
+file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -12,6 +13,13 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news New airport bus, stairs, loaders, catering and fuel trucks
+news Parked airliners have real wheels, legs and fan blades
+news New boarding bridges, baggage carts and floodlights
+news New cabin doors, crew seats and toilets
+news Terminals with real facades and roofs all over the world
+news Flight deck: tablet, headsets, cups, circuit breakers
+news Fixed: planes on the grass, blue wet grass, 787 landing gear
 news Cabin: bins with doors and latches, reading lights, galleys with trolleys, ovens and coffee
 news Cockpit: pilot seats with armrests and belts, real knobs and switches in every plane
 news Airports: new vans, trucks, pushback tugs and baggage tractors
