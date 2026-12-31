@@ -1,7 +1,7 @@
-version 0.995
+version 0.996
 base 0.73
-file 35026772 0544b3b279db745b2879be2058b54371e4a91fc87688eec31d8b043e6ef597fa update/Patch-0.995.0.pck | packs/Patch-0.995.0.pck
-file 4047360 0295e0e5eff85fe53a4c78755ebb4dc1ad8edde97ae9683ef41135e8f9613f2e update/shear.dll | shear.dll
+file 35546116 f04316b2db836f9c5a6207ddf5dbe148dcbe126612d6584738d1d9d30f41f2e8 update/Patch-0.996.0.pck | packs/Patch-0.996.0.pck
+file 4062208 f35108ff68abba33ed48ef5140ed544d10f0ceafd4aea01b4e76a39b718db745 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,9 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Hangars and warehouses with real doors and walls
+news New airport fire engine and toilet truck
+news Real runway, approach and landing lamps
 news New airport bus, stairs, loaders, catering and fuel trucks
 news Parked airliners have real wheels, legs and fan blades
 news New boarding bridges, baggage carts and floodlights
