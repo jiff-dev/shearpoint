@@ -1,7 +1,7 @@
-version 0.999.6
+version 0.999.7
 base 0.73
-file 53209484 9924286da5d27016693425af857da1e92b06dfac6a7f62b723c052b5f20a6601 update/Patch-0.999.6.pck | packs/Patch-0.999.6.pck
-file 4121600 4603cb4050e3589c3799b7d96875a5b2da8f7101a45d6e0d54eb3babe78e473a update/shear.dll | shear.dll
+file 53223480 099ea679c2667696190d9558eeae4eead4391e1cca32767aad845019c073fcea update/Patch-0.999.7.pck | packs/Patch-0.999.7.pck
+file 4126720 b53740445d7956803ec8ce76598e18ab28859060454214694302f1611a41f923 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Mountains hide in the clouds: fly in blind and you hit the rock
+news Clouds climb over high peaks like in the real Alps
 news A320 up close: 3D frames on every window and door, made in Blender
 news The other airliners (not yet the 747) get 3D window and door frames too
 news New York JFK: the new Terminal 4 shows now
