@@ -1,12 +1,12 @@
-version 0.9999.5
+version 0.9999.6
 base 0.73
-file 53329872 bef3502df81824bca01ce4334d7d42c647714677cd32ae0a9b7f4645cbc7f2fa update/Patch-0.9999.5.pck | packs/Patch-0.9999.5.pck
+file 53355332 f416ed1e780893a0007d7355919e434aed65d649a67bec7acf88491ccdf319f7 update/Patch-0.9999.6.pck | packs/Patch-0.9999.6.pck
 file 4157440 f6bdbc3822619e42e7d2efdcaa85052e90e1aa9fde234b3727c0ac7632031ff9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
 file 28659424 d0a1585157440f9a1258851c541ff043da335aec8ce8f872f076834829488eac update/Trailer.pck | packs/Trailer.pck
-file 10149872 88478062b0887c97bc687a23985bc08915a884fc339bfaa05e50e43dffe40a16 update/Sounds.pck | packs/Sounds.pck
+file 11348176 3834d98f96cd999f28cc24d3c7f39f53e11253e4044a49ea34aed52ab84c0464 update/Sounds.pck | packs/Sounds.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -15,6 +15,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Flocks of gulls at the airport: they fly off when you come, and a bird strike can cost you an engine
+news Fog over the wing and white threads from its tips in damp air
+news Water spray on a wet runway and hot air behind the engines
+news Passengers talk, and clap after a soft landing (real recordings)
 news No more light-blue scraps on the ground at Istanbul and other airports
 news Crash in a city and you can always walk to the black box and the evidence
 news The trees on the island look real now, near and far
