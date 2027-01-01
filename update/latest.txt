@@ -1,7 +1,7 @@
-version 0.999.7
+version 0.999.8
 base 0.73
-file 53223480 099ea679c2667696190d9558eeae4eead4391e1cca32767aad845019c073fcea update/Patch-0.999.7.pck | packs/Patch-0.999.7.pck
-file 4126720 b53740445d7956803ec8ce76598e18ab28859060454214694302f1611a41f923 update/shear.dll | shear.dll
+file 53223816 522f80bd6ff604033b5e6efdb2b485b885c39a9d463beb71e8bf3d46e778bdab update/Patch-0.999.8.pck | packs/Patch-0.999.8.pck
+file 4126720 2f013169dec011565c35c0fe3a46a478390170ca313995d13368f6cee23b2297 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Crazy turbulence in every cloud: hold on tight
+news Hard blows rattle the whole cockpit
 news Mountains hide in the clouds: fly in blind and you hit the rock
 news Clouds climb over high peaks like in the real Alps
 news A320 up close: 3D frames on every window and door, made in Blender
