@@ -1,7 +1,7 @@
-version 0.9999.7
+version 0.9999.8
 base 0.73
-file 53380572 e7839103f7601f80689e18aea17898a5eacdb1247c9ab2e37e75ec8b86e945a6 update/Patch-0.9999.7.pck | packs/Patch-0.9999.7.pck
-file 4157440 f6bdbc3822619e42e7d2efdcaa85052e90e1aa9fde234b3727c0ac7632031ff9 update/shear.dll | shear.dll
+file 53388552 429863b0b9be608b641e12fd62719e642094ffaa8ac701362cf1140df9075810 update/Patch-0.9999.8.pck | packs/Patch-0.9999.8.pck
+file 4167168 98f7df5cd71d82d82f863e2c8eb1d67a9794fb4380f9a53249552d995995b9e9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -15,6 +15,11 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Real mountain wind: rising air in front, falling air behind
+news Warm rising air on sunny days: glide with the engine off
+news Windshear under thunderstorms, wake turbulence behind airliners
+news Hot brakes get weaker, tyres can burst and slide on deep water
+news Engines bang when the air comes from the side
 news Northern lights and shooting stars (try a clear night in Helsinki or Tromso)
 news Rainbows, and your shadow with rings of colour on the clouds below
 news Lightning can hit your aircraft in a storm
