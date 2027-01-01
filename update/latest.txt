@@ -1,7 +1,7 @@
-version 0.9999.9
+version 0.9999.91
 base 0.73
-file 53389320 cfb9ee6a59a3ca64a0c884cb697138ec9b8cabb4576bfa8fee002a74e21e59c1 update/Patch-0.9999.9.pck | packs/Patch-0.9999.9.pck
-file 4189696 7324be455c28c28f517bf751db15d01782fce3006fb3c509c695683fdefb2e6c update/shear.dll | shear.dll
+file 53531540 d835c9c168b379270c1f01e0b199e65956a2a5382c23f1a8cb4661e066b24ec7 update/Patch-0.9999.91.pck | packs/Patch-0.9999.91.pck
+file 4197888 1cc4e82bfc912d60066f8dd164db97c5bd43c4a1bddc7ffb1ffd2b0a6a7527d1 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -15,6 +15,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news The airports of the Balkans like the real ones: 149 terminals at 91 airports with their real outline, roof, colours and name
+news 18 control towers on their real places: Istanbul 90 m, Athens 68 m
 news New autopilot: it plans a real path around the hills
 news No more endless circles: it lines up in one clean curve
 news Lands in valleys like Innsbruck, Sion, Queenstown and Paro
