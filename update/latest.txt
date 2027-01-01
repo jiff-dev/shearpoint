@@ -1,7 +1,7 @@
-version 0.999.4
+version 0.999.5
 base 0.73
-file 53169868 e81d1cd1a09725660d481723a44cdcba61c77e92c0970caef3dd72957523f898 update/Patch-0.999.4.pck | packs/Patch-0.999.4.pck
-file 4122112 562199638579b071297b0eb42de7b7a7b34b17bb1f54a928f12c6ed21b42ecd2 update/shear.dll | shear.dll
+file 53169868 7b7436013987f39cd1af87365320f1cb077fb094dc1b7cd75ca0b1b3aa33ebb9 update/Patch-0.999.5.pck | packs/Patch-0.999.5.pck
+file 4121600 4603cb4050e3589c3799b7d96875a5b2da8f7101a45d6e0d54eb3babe78e473a update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -13,6 +13,7 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news New York JFK: the new Terminal 4 shows now
 news Dubai, London Heathrow and New York JFK: real terminals made in Blender
 news Trees of many more shapes, in 3D farther out
 news Houses and terminals in real 3D: windows, doors, bars, entrances
