@@ -1,6 +1,6 @@
-version 0.999.9
+version 0.9999
 base 0.73
-file 53225912 a268c38f78f17f547c0d5f5275cf03b1b0498dbbfb6ebc10fb0d3626da7d14c0 update/Patch-0.999.9.pck | packs/Patch-0.999.9.pck
+file 53263400 37a82a3a2856997d40122b34591b1c594a0dde6ff3365888a75e3598cdfae0b0 update/Patch-0.9999.0.pck | packs/Patch-0.9999.0.pck
 file 4145152 9d6ccadf870b26d7e8b8a78eaf04a0527967c0dc15e21d02459760ba78720ee9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -13,6 +13,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Crash investigation: crash, press Enter and find out why you crashed
+news Walk through your own wreck, find the black box and see the last minute again
 news Helsinki: the crossing runways are fixed, no more grass across them
 news No more airfields on top of cliffs: almost 4,000 runways put back on the ground
 news Crazy turbulence in every cloud: hold on tight
