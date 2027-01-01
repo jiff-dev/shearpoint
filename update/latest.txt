@@ -1,6 +1,6 @@
-version 0.9999.6
+version 0.9999.7
 base 0.73
-file 53355332 f416ed1e780893a0007d7355919e434aed65d649a67bec7acf88491ccdf319f7 update/Patch-0.9999.6.pck | packs/Patch-0.9999.6.pck
+file 53380572 e7839103f7601f80689e18aea17898a5eacdb1247c9ab2e37e75ec8b86e945a6 update/Patch-0.9999.7.pck | packs/Patch-0.9999.7.pck
 file 4157440 f6bdbc3822619e42e7d2efdcaa85052e90e1aa9fde234b3727c0ac7632031ff9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -15,6 +15,11 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Northern lights and shooting stars (try a clear night in Helsinki or Tromso)
+news Rainbows, and your shadow with rings of colour on the clouds below
+news Lightning can hit your aircraft in a storm
+news Hot-air balloons on calm mornings
+news Brakes get hot and smoke, jets blow up dust and water
 news Flocks of gulls at the airport: they fly off when you come, and a bird strike can cost you an engine
 news Fog over the wing and white threads from its tips in damp air
 news Water spray on a wet runway and hot air behind the engines
