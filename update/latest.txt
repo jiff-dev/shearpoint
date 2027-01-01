@@ -1,12 +1,12 @@
-version 0.9999.2
+version 0.9999.3
 base 0.73
-file 53294768 8b2af6609b65d7b6fe909ccf1ba0d46468eff6805172adfdcef679ecf1436229 update/Patch-0.9999.2.pck | packs/Patch-0.9999.2.pck
-file 4152832 834c7243991f82f0aa6bbce0811ead731938cab53c90b49e0561b57657254742 update/shear.dll | shear.dll
+file 53309996 ae1ca5f772cd5dc3535eaa5d204b72276b90e86bbb5ff34a37d93352a323925e update/Patch-0.9999.3.pck | packs/Patch-0.9999.3.pck
+file 4157440 f6bdbc3822619e42e7d2efdcaa85052e90e1aa9fde234b3727c0ac7632031ff9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
 file 28659424 d0a1585157440f9a1258851c541ff043da335aec8ce8f872f076834829488eac update/Trailer.pck | packs/Trailer.pck
-file 8574116 3f7466ce6de301d37684e8536143e3aebe586841d0c6420ba29e2d112999dd35 update/Sounds.pck | packs/Sounds.pck
+file 10149872 88478062b0887c97bc687a23985bc08915a884fc339bfaa05e50e43dffe40a16 update/Sounds.pck | packs/Sounds.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -15,6 +15,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Crash near an airport and the fire engines come, with sirens and foam
+news Real smoke, dust and tyre smoke: they are not all black any more
+news Real 3D windows and doors on the 747 and the A380
+news Wind, birds, crickets and your own footsteps, all real recordings
 news Real sounds: engines, cockpit, cabin, tyres, rain, thunder, fire and crashes are recordings of real planes now
 news Real pilots and controllers on the radio
 news Parts torn off in a crash stay on the ground
