@@ -1,10 +1,11 @@
-version 0.9999
+version 0.9999.1
 base 0.73
-file 53263400 37a82a3a2856997d40122b34591b1c594a0dde6ff3365888a75e3598cdfae0b0 update/Patch-0.9999.0.pck | packs/Patch-0.9999.0.pck
+file 53277628 95403c835773dd1294f65b95c307b97e2fb0fc4f92a139b06988cb90fabe137d update/Patch-0.9999.1.pck | packs/Patch-0.9999.1.pck
 file 4145152 9d6ccadf870b26d7e8b8a78eaf04a0527967c0dc15e21d02459760ba78720ee9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
+file 28659424 d0a1585157440f9a1258851c541ff043da335aec8ce8f872f076834829488eac update/Trailer.pck | packs/Trailer.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -13,6 +14,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news The trailer is in the game: it plays once at the start, and there is a button in the menu
+news After a crash, the hint to investigate it stays on the screen
 news Crash investigation: crash, press Enter and find out why you crashed
 news Walk through your own wreck, find the black box and see the last minute again
 news Helsinki: the crossing runways are fixed, no more grass across them
