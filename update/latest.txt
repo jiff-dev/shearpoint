@@ -1,6 +1,6 @@
-version 0.9999.4
+version 0.9999.5
 base 0.73
-file 53326592 a64ac1c05ff8f1d809bb596d2617033be1627520eebf71d3d52f3fad3c1c0b10 update/Patch-0.9999.4.pck | packs/Patch-0.9999.4.pck
+file 53329872 bef3502df81824bca01ce4334d7d42c647714677cd32ae0a9b7f4645cbc7f2fa update/Patch-0.9999.5.pck | packs/Patch-0.9999.5.pck
 file 4157440 f6bdbc3822619e42e7d2efdcaa85052e90e1aa9fde234b3727c0ac7632031ff9 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -15,6 +15,8 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news No more light-blue scraps on the ground at Istanbul and other airports
+news Crash in a city and you can always walk to the black box and the evidence
 news The trees on the island look real now, near and far
 news Airport workers wear proper helmets
 news Crash near an airport and the fire engines come, with sirens and foam
