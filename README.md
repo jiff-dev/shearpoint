@@ -1,4 +1,4 @@
-# Shearpoint 0.9999.1 beta, the game files
+# Shearpoint 0.9999.2 beta, the game files
 
 **Easiest:** [download the launcher](https://github.com/jiff-dev/shearpoint/raw/game/Shearpoint-Launcher.exe), put it into an empty folder, start it and click **Install**.
 
