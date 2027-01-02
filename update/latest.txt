@@ -1,6 +1,6 @@
-version 0.9999.97
+version 0.9999.98
 base 0.73
-file 61303408 b0b2d7ee1a8c04f39707f8290fb97a7f3610edc3f0bccdc79559dc7962faa322 update/Patch-0.9999.97.pck | packs/Patch-0.9999.97.pck
+file 61319880 17babf6fff173adb1adf561747a0e144b43018be5c4512320d5e57c439dfbfa2 update/Patch-0.9999.98.pck | packs/Patch-0.9999.98.pck
 file 4240896 55fe575406699d25b2d19bfeccef47ebc374b7a15ffa2b8da127b4fb79d9156d update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -18,6 +18,11 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news A new lobby: your plane on the runway, your pilot in front of it, and one big PLAY button
+news Friends in your room stand beside you with their names, and + invites more
+news Tabs on top for planes, map, missions, career, airline and friends
+news Turn the view round your plane with the mouse, and change planes with the arrows
+news Main menu in the pause menu brings you back to the lobby
 news Houses stand in the ground now: earth, dirt, moss and shade at the foot of every wall near you
 news Grass, weeds and small stones grow right up to the houses, and not on paved yards
 news Bricks have real joints, and no more orange or purple porches
