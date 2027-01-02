@@ -1,6 +1,6 @@
-version 0.9999.99
+version 0.9999.991
 base 0.73
-file 83015344 caa924b0eb756126ef98e98f69237f51048d9f4be73a88a832ed2bca57d65d1b update/Patch-0.9999.99.pck | packs/Patch-0.9999.99.pck
+file 83028616 57c0826cddf07f049c74e2f0f5636f9f3bf589ee63a3c72ef67864339e9a28a4 update/Patch-0.9999.991.pck | packs/Patch-0.9999.991.pck
 file 4240896 55fe575406699d25b2d19bfeccef47ebc374b7a15ffa2b8da127b4fb79d9156d update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
@@ -18,6 +18,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Three new challenges every day, with extra minutes towards your next rank
+news A card after every landing: your grade, touchdown, centreline and rank
+news Friends see your emote the moment you press B
+news 726 runways now have their right length
 news The locker is here: 24 outfits for your pilot, from captain to firefighter
 news 13 emotes with real recorded movements. Press B in the lobby
 news Choose the colour of your light ring and a title under your name
