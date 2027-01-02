@@ -1,7 +1,7 @@
-version 0.9999.94
+version 0.9999.95
 base 0.73
-file 58763692 1b46bc12db588b0c84976c8bfe07a6ccf7d1d0c4af67be6ef9af74bd40c88230 update/Patch-0.9999.94.pck | packs/Patch-0.9999.94.pck
-file 4207616 6885af81334e0f8caecd12da7009233c87298ea4730f6036957dae04ae3b733f update/shear.dll | shear.dll
+file 61242676 aaf12afb6340e6cb2c4e29f2649802c3ebd00bb60c458231567748365966f1d7 update/Patch-0.9999.95.pck | packs/Patch-0.9999.95.pck
+file 4208640 388d92f907ed86e027ddbc711217ce1c39742fec86305b717dbeb47a1976e419 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -15,6 +15,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Big bug check: 1,200 runways moved to where the real ones are, some were over a kilometre off
+news Real runway lengths, taxiways and terminals that fit, missing terminals are back
+news The autopilot no longer stalls a heavy 747 with the airbrakes out, and lands it softer
+news After a repair the aircraft has its lost fuel again
 news The whole world: the terminals of 4,000 airports with their real outline and size
 news New: Africa, both Americas and Oceania. Denver with its tents, Chicago, Los Angeles, Rio, Cairo, Cape Town, Sydney
 news Concrete up to the terminal wall where there was a strip of grass
