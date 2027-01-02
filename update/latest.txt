@@ -1,7 +1,7 @@
-version 0.9999.92
+version 0.9999.93
 base 0.73
-file 54493612 1706478e85d856f1c52cc6c61c445f482f060480f4f819147a4e8b5f33f24e9e update/Patch-0.9999.92.pck | packs/Patch-0.9999.92.pck
-file 4197888 1cc4e82bfc912d60066f8dd164db97c5bd43c4a1bddc7ffb1ffd2b0a6a7527d1 update/shear.dll | shear.dll
+file 56080012 0b1e9827bd6509e8b7741c0d970c2f524241f6e46c66087eb0ed403a4476eea2 update/Patch-0.9999.93.pck | packs/Patch-0.9999.93.pck
+file 4206080 90af59e80260b095dbe02070b8d946577d5cb334b2730f9db6bab150b19d6538 update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -15,6 +15,10 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news All of Asia like the real one: 1,226 airports with their real outline and size
+news Beijing, Hong Kong, Seoul, Tokyo, Singapore, Bangkok, Delhi, Doha, Abu Dhabi and 140 more with their own roof and glass
+news More boarding bridges worldwide: Munich 58 instead of 15, with long walkways on columns
+news Names on the roofs in Chinese, Japanese, Korean and Russian
 news All of Europe like the real one: 1,268 terminals at 709 airports with their real outline and size
 news Madrid, Paris, Frankfurt, Munich, Amsterdam, Bilbao, Oslo, Zurich and 190 more with their own roof, glass and name
 news 132 real control towers on their real places
