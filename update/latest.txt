@@ -1,7 +1,7 @@
-version 0.9999.96
+version 0.9999.97
 base 0.73
-file 61267664 49811e0300a7257c21cc050e4ef6b46b01e91cd8a5ebea51648d9b20c1af1cd2 update/Patch-0.9999.96.pck | packs/Patch-0.9999.96.pck
-file 4209664 21404e6cf1bbef1df09b70a72dbe1a040b02716b60f3552beab8d74108a9dec1 update/shear.dll | shear.dll
+file 61303408 b0b2d7ee1a8c04f39707f8290fb97a7f3610edc3f0bccdc79559dc7962faa322 update/Patch-0.9999.97.pck | packs/Patch-0.9999.97.pck
+file 4240896 55fe575406699d25b2d19bfeccef47ebc374b7a15ffa2b8da127b4fb79d9156d update/shear.dll | shear.dll
 file 875520 5326e4c677e2fa481051fbdfae9aae2714725e4d9330686fffb5d6dceafe5a49 update/launcher.exe | Shearpoint Launcher.exe
 file 10090536 333e340dd242f45c2e79fbbab26635d75bab2682b31ca2d3023681e11e0f7a92 update/Airlines.pck | packs/Airlines.pck
 file 53457032 cd340aa9cb5be7aee9d0458d70120834b7d041041fdf83a0b5f54e750e3806e1 update/Nature.pck | packs/Nature.pck
@@ -9,6 +9,7 @@ file 28659424 d0a1585157440f9a1258851c541ff043da335aec8ce8f872f076834829488eac u
 file 11348176 3834d98f96cd999f28cc24d3c7f39f53e11253e4044a49ea34aed52ab84c0464 update/Sounds.pck | packs/Sounds.pck
 file 55925156 c0c643553a32656fbd16f26322c00a3b50fcdb224be3d9b4c37c5e046041c859 update/Ground1.pck | packs/Ground1.pck
 file 67111076 8c8319966fe357c25d0e3323ab3838589ab9fd7c93dcea3f8ae6208a1be5b341 update/Ground2.pck | packs/Ground2.pck
+file 98919176 50418fae9f16aa4f0ec18fb48ac0a27843d602312c38a34bd63df971a1d26914 update/Ground3.pck | packs/Ground3.pck
 server wss://shearpoint-production.up.railway.app
 full 0.73 483690929 6c6bcb51fff76df13b1cd25284242c18df1802904835388d3acfc184f9d62d22
 part 94371840 Shearpoint.zip.001
@@ -17,6 +18,11 @@ part 94371840 Shearpoint.zip.003
 part 94371840 Shearpoint.zip.004
 part 94371840 Shearpoint.zip.005
 part 11831729 Shearpoint.zip.006
+news Houses stand in the ground now: earth, dirt, moss and shade at the foot of every wall near you
+news Grass, weeds and small stones grow right up to the houses, and not on paved yards
+news Bricks have real joints, and no more orange or purple porches
+news Three new scanned boulders, and trees beside you twice as sharp from High on
+news This update is bigger once more, because of the trees
 news The ground is twice as sharp and really 3D: stones and earth stand up near you and throw shadows
 news Made from real scans of soil, rock, sand and leaves, not drawings
 news Loose stones lie on dry ground as real 3D models
