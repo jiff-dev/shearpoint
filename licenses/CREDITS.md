@@ -39,7 +39,7 @@ Godot Engine, MIT licence. Ground, bark and leaf textures from the earlier versi
 - **Boeing, Airbus** and the names of their aircraft are trademarks of their owners, who have nothing to do with this game.
 - Lettering: Inter, Archivo, Montserrat, Cinzel, Playfair Display, Nunito and Poppins (SIL Open Font License), GNU FreeSerif and DejaVu Sans. Only pictures of the words are in the game, not the fonts.
 
-Ground photographs: "Rocky Terrain 03" and "Aerial Grass Rock" from Poly Haven (polyhaven.com), CC0, changed in colour and contrast. Concrete and asphalt of the airports: "Asphalt 04" and "Aerial Asphalt 01" from Poly Haven, CC0, evened out and changed in colour. Surfaces of vehicles, decks and walls: "Green Metal Rust", "Metal Plate" and "White Plaster 02" from Poly Haven, CC0, reduced to their detail.
+Ground up close: "Leafy Grass", "Forrest Ground 01", "Leaves Forest Ground", "Dense Sand", "Marble Cliff 03", "Rock Face 03" and "Rocky Trail" from Poly Haven (polyhaven.com), CC0, changed in colour and contrast. Ground photographs: "Rocky Terrain 03" and "Aerial Grass Rock" from Poly Haven (polyhaven.com), CC0, changed in colour and contrast. Concrete and asphalt of the airports: "Asphalt 04" and "Aerial Asphalt 01" from Poly Haven, CC0, evened out and changed in colour. Surfaces of vehicles, decks and walls: "Green Metal Rust", "Metal Plate" and "White Plaster 02" from Poly Haven, CC0, reduced to their detail.
 
 ## Voices
 - **Tower, pilots, co-pilot, ground and cabin crew, warnings**: spoken by the free voices of Kokoro-82M (hexgrad, Apache License 2.0, run with kokoro-onnx, MIT License) and made to sound like a radio by `tools/voice/bake.py`. The model itself is not in the game, only what it said. No real person speaks.
